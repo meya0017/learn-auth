@@ -77,8 +77,3 @@ npm run db:studio
 - How JWT tokens keep a user logged in
 - How to protect routes on the frontend
 - How to save and update user data in SQL with Prisma
-
-## Note
-
-The `.env` file is not committed (it has secrets).
-Copy `server/.env.example` to `server/.env` when you set up the project.
